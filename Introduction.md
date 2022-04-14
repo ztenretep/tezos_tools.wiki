@@ -4,7 +4,7 @@ In principle crypto coins deal with 3 things. With respect to wallets there is a
 
 The public key is the account number and the private key is the personal identification number. Sometimes secret 12 word phrase and private key are interchangeable.
 
-# Tezos
+# Tezos Methodology
 
 The methodology of Tezos is a little bit different, as expected from what most people believe to know.
 
