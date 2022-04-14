@@ -12,4 +12,4 @@ Working with Tezos the following wording is used. Tezos works with mnemonics, se
 
 The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.
 
-To be cont'd ...
+**To be cont'd ...**
