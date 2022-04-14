@@ -1,15 +1,13 @@
 # Installation
 
-## Remark
+<p>In addition to the general known installation instructions, I had to review and install other packages.</p>
 
-<p>In addition to the general installation instructions, I had other packages to review and install.</p>
-
-## Using apt
+## Using Linux command apt
 
 <div class="snippet-clipboard-content position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo apt install libsodium-dev libsecp256k1-dev libgmp-dev"><pre><code>sudo apt install libsodium-dev libsecp256k1-dev libgmp-dev
 </code></pre></div>
 
-## Using pip
+## Using Linux command pip
 
 <div class="snippet-clipboard-content position-relative overflow-auto" data-snippet-clipboard-copy-content="pip install wheel setuptools pkginfo cryptography"><pre><code>pip install wheel setuptools pkginfo cryptography</code></pre></div>
 
