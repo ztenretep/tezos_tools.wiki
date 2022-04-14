@@ -22,6 +22,10 @@ The Tezos subunit is 0.000001 Mutez. This influences the number of possible plac
 
 In the blockchain the balance is stored as raw string without seperator. Dividing a number by 1000000 results the balance which is 1 Mutez.
 
+# Mainnet vs. Testnets
+
+The scripts are written, that they can used in the Tezos Mainnet, directly. If you like, change the network constant and use them in another net.
+
 # User Cases
 
 ## 12 word passphrase vs. private key
