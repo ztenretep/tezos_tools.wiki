@@ -8,6 +8,6 @@ By publishing it, I am forced to think again about what I have learned. While do
 
 The presented informations will not be complete nor perfect. This is not the intention and the goal.
 
-I hope you enjoy one or another script/tool or/and information!
+I hope you enjoy one or another script or tool and one or another information given!
 
 
