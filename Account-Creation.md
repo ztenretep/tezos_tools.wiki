@@ -2,7 +2,7 @@
 
 The script <code>publickey_creation.py</code> is able to create a tz1 Tezos implicite account address.
 
-The created account address can be used to send Tezos to. But an amount of money cannot be send to another Tezos address. Delegation is also not possible.
+The created account address can be used to send Tezos to it. But an amount of money cannot be send from this Tezos address to another Tezos address. Delegation is also not possible.
 
 # Account activation
 
