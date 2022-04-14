@@ -1,4 +1,4 @@
-# Account creation
+# Account preparation
 
 The script <code>publickey_creation.py</code> is able to create a tz1 Tezos implicite account address.
 
