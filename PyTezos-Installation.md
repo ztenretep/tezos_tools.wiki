@@ -1,0 +1,1 @@
+ <p><mark>sudo apt install libsodium-dev libsecp256k1-dev libgmp-dev pkg-config</mark></p>
