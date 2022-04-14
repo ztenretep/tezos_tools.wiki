@@ -2,12 +2,12 @@
 
 <p>In addition to the general known installation instructions, I had to review and install other packages.</p>
 
-## Using Linux command apt
+### Using Linux command apt
 
 <div class="snippet-clipboard-content position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo apt install libsodium-dev libsecp256k1-dev libgmp-dev"><pre><code>sudo apt install libsodium-dev libsecp256k1-dev libgmp-dev
 </code></pre></div>
 
-## Using Linux command pip
+### Using Linux command pip
 
 <div class="snippet-clipboard-content position-relative overflow-auto" data-snippet-clipboard-copy-content="pip install wheel setuptools pkginfo cryptography"><pre><code>pip install wheel setuptools pkginfo cryptography</code></pre></div>
 
