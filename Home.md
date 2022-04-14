@@ -1,4 +1,4 @@
-Welcome to the tezos_tools wiki!
+****Welcome to the tezos_tools wiki!****
 
 On the pages in this Wiki I will write down some things I learned while using Python together with Tezos.
 
