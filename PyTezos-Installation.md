@@ -1,4 +1,4 @@
-# Installation Note
+### Installation Note
 
 <p>In addition to the general known installation instructions, I had to review and install other packages using apt and pip.</p>
 
