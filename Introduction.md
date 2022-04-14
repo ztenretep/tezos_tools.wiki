@@ -12,4 +12,11 @@ Working with Tezos the following wording is used. Tezos works with mnemonics, se
 
 The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.
 
+Tezos addresses can start with tz1, tz2 or tz3. The scripts deal only with the tz1 addresses at the moment.
+
+# User Case
+
+Let' say a 12 word passphrase of a wallet is given. Then the secret key as well as the public key can be calculated. Both can be compared with the public and private key From the Tezos wallet inside. Do they match, the wallet is using the 12 word passphrase for calculation, otherwise they use a 'secret' method.
+
+
 **To be cont'd ...**
