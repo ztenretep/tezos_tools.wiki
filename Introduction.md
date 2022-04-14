@@ -8,4 +8,10 @@ The public key is the account number and the private key is the personal identif
 
 The methodology of Tezos is a little bit different, as expected from what most people believe to know.
 
+Working with Tezos the following wording is used. Tezos works with mnemonics, secret keys, public keys, public key hashes and public keys.
+
+The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.
+
+Secret Key
+
 To be cont'd ...
