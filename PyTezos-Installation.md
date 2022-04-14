@@ -1,6 +1,6 @@
 # Installation Note
 
-<p>In addition to the general known installation instructions, I had to review and install other packages.</p>
+<p>In addition to the general known installation instructions, I had to review and install other packages using apt and pip.</p>
 
 ### Under Debian and other apt-based distributions using Linux command apt
 
