@@ -1,4 +1,4 @@
-# Wallet, 12 word phrase, public key and private key
+# 12 word phrase, public key and private key
 
 In principle crypto coins deal with 3 things. With respect to wallets there is a secret 12 word phrase to set up a wallet. Inside of a wallet it is common practice to deal with public keys as well as with private keys.
 
@@ -12,7 +12,7 @@ Working with Tezos the following wording is used. Tezos works with mnemonics, se
 
 The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.
 
-# Types of Tezos Implicit Accounts
+# Tezos Implicit Accounts
 
 Tezos addresses can start with tz1, tz2 or tz3. The scripts deal only with the tz1 addresses at the moment.
 
@@ -35,5 +35,9 @@ Let' say a 12 word passphrase of a wallet is given. Then the secret key as well 
 ## Short vs. long private keys
 
 Using the scripts a short Tezos private key (secret key) can be determined from the long or full Tezos private key and vice versa.
+
+## Tezos delegation
+
+There is a long list of bakers which can be found on different locations in the web. When we are dealing with wallets the wallet decided which baker can be used for baking. With a Python oneliner, this can be done from the command line interface. You need PyTezos installed, your private key and the Tezos address of a baker of your choice.
 
 **To be cont'd ...**
