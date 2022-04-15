@@ -8,7 +8,7 @@
 
 <p align="justify">The script <code>reveal_key.py</code> activates an existing tz1 Tezos implicite account address.</p>
 
-<p align="justify">After the reveal key operation the implicite account address is full usable.</p>
+<p align="justify">After the reveal key operation the implicite account address is full usable (see also To-Do).</p>
 
 # To-Do
 
