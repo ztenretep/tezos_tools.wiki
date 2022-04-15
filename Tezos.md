@@ -1,0 +1,3 @@
+Bitcoin is one crypto coin which based on proof-of-work. Bitcoin are produced by cryto mining. The concept of Tezos based on proof-of-stake. This is one reason why I am focusing on Tezos. The difference to other proof-of-stake coins is that Tezos calls staking baking. Therefor you need a Baker.
+
+to be cont'd ...
