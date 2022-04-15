@@ -1,6 +1,6 @@
 # 12 word phrase, public key and private key
 
-In principle crypto coins deal with 3 things. With respect to wallets there is a secret 12 word phrase to set up a wallet. Inside of a wallet it is common practice to deal with public keys as well as with private keys.
+<p align="justify">In principle crypto coins deal with 3 things. With respect to wallets there is a secret 12 word phrase to set up a wallet. Inside of a wallet it is common practice to deal with public keys as well as with private keys.</p>
 
 The public key is the account number and the private key is the personal identification number. Sometimes secret 12 word phrase and private key are interchangeable.
 
