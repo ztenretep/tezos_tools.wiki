@@ -14,27 +14,27 @@
 
 # Tezos Implicit Accounts
 
-Tezos addresses can start with tz1, tz2 or tz3. The scripts deal only with the tz1 addresses at the moment.
+<p align="justify">Tezos addresses can start with tz1, tz2 or tz3. The scripts deal only with the tz1 addresses at the moment.</p>
 
 # Tezos and Mutez
 
-The Tezos subunit is 0.000001 Mutez. This influences the number of possible places after the decimal point of Tezos.
+<p align="justify">The Tezos subunit is 0.000001 Mutez. This influences the number of possible places after the decimal point of Tezos.</p>
 
-In the blockchain the balance is stored as raw string without seperator. Dividing a number by 1000000 results the balance which is 1 Mutez.
+<p align="justify">In the blockchain the balance is stored as raw string without seperator. Dividing a number by 1000000 results the balance which is 1 Mutez.</p>
 
 # Mainnet vs. Testnets
 
-The scripts are written, that they can used in the Tezos Mainnet, directly. If you like, change the network constant and use them in another net.
+<p align="justify">The scripts are written, that they can used in the Tezos Mainnet, directly. If you like, change the network constant and use them in another net.</p>
 
 # User Cases
 
 ## 12 word passphrase vs. private key
 
-Let' say a 12 word passphrase of a wallet is given. Then the secret key as well as the public key can be calculated. Both can be compared with the public and private key from the Tezos wallet inside. Do they match, the wallet is using the 12 word passphrase for calculation, otherwise they use a 'secret' method.
+<p align="justify">Let' say a 12 word passphrase of a wallet is given. Then the secret key as well as the public key can be calculated. Both can be compared with the public and private key from the Tezos wallet inside. Do they match, the wallet is using the 12 word passphrase for calculation, otherwise they use a 'secret' method.</p>
 
 ## Short vs. long private keys
 
-Using the scripts a short Tezos private key (secret key) can be determined from the long or full Tezos private key and vice versa.
+<p align="justify">Using the scripts a short Tezos private key (secret key) can be determined from the long or full Tezos private key and vice versa.</p>
 
 ## Tezos delegation
 
