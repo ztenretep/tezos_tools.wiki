@@ -6,11 +6,11 @@
 
 # Tezos Methodology
 
-The methodology of Tezos is a little bit different, as expected from what most people believe to know.
+<p align="justify">The methodology of Tezos is a little bit different, as expected from what most people believe to know.</p>
 
-Working with Tezos the following wording is used. Tezos works with mnemonics, secret keys, public keys, public key hashes and public keys.
+<p align="justify">Working with Tezos the following wording is used. Tezos works with mnemonics, secret keys, public keys, public key hashes and public keys.</p>
 
-The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.
+<p align="justify">The Tezos secret key is the Wallet private key and the Tezos public key hash is the Wallet public key.</p>
 
 # Tezos Implicit Accounts
 
@@ -38,6 +38,6 @@ Using the scripts a short Tezos private key (secret key) can be determined from 
 
 ## Tezos delegation
 
-There is a long list of bakers which can be found on different locations in the web. When we are dealing with wallets the wallet decided which baker can be used for baking. With a Python oneliner, this can be done from the command line interface. You need PyTezos installed, your private key and the Tezos address of a baker of your choice.
+<p align="justify">There is a long list of bakers which can be found on different locations in the web. When we are dealing with wallets the wallet decided which baker can be used for baking. With a Python oneliner, this can be done from the command line interface. You need PyTezos installed, your private key and the Tezos address of a baker of your choice.</p>
 
 **To be cont'd ...**
