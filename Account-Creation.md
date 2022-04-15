@@ -9,5 +9,3 @@ The created account address can be used to send Tezos to it. But an amount of Te
 The script <code>reveal_key.py</code> activates an existing tz1 Tezos implicite account address.
 
 After the reveal key operation the implicite account address is full usable.
-
-****to be cont'd ...****
