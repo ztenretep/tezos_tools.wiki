@@ -1,5 +1,6 @@
 ****Welcome to the tezos_tools wiki!****
 
+<p align="justify">
 On the pages in this Wiki I will write down some things I learned while using Python together with Tezos.
 
 While searching the net I was of the opinion that there is a lack on user friendly informations which allows to start working without resistances on doing some programming.
@@ -8,6 +9,6 @@ By publishing it, I am forced to think again about what I have learned. While do
 
 The presented informations will not be complete nor perfect. This is not the intention and the goal.
 
-I hope you enjoy one or another script or tool and one or another information given!
+I hope you enjoy one or another script or tool and one or another information given!</p>
 
 
