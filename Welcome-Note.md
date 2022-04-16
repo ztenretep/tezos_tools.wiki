@@ -1,5 +1,3 @@
-****Welcome to the tezos_tools wiki!****
-
 <p align="justify">On the pages in this Wiki I will write down some things I learned while using Python together with PyTezos on the Tezos blockchain.</p>
 
 <p align="justify">While searching the Internet I was of the opinion that there is a lack on user friendly informations which allows to start working without resistances on doing some programming.</p>
